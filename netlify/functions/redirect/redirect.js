@@ -26,14 +26,14 @@ exports.handler = async (event, context) => {
     );
     const currentIndex = findResult ? findResult.index : 1;
 //whatsapp 1 thiago ; whatsapp 2 joice
-    let whatsappNumber1 = process.env.WHATSAPP_NUMBER_1;
+    let whatsappNumber1 = process.env.WHATSAPP_NUMBER_122;
     let whatsappNumber2 = process.env.WHATSAPP_NUMBER_2;
 
     if (!whatsappNumber1 || !whatsappNumber2) {
       throw new Error('Variáveis de ambiente dos números do WhatsApp não configuradas.');
     }
 
-    const mensagem = 'Opa%21+Vim+pela+Bio+do+instagram%2C+gostaria+de+saber+mais+como+voces+pod%C3%AAm+me+ajudar.';
+    const mensagem = 'Opa%21+Vim+pelo+anuncio%2C+gostaria+de+saber+mais+como+voces+pod%C3%AAm+me+ajudar.';
 
     const today = new Date();
     const dayOfWeek = today.getDay(); // 0 for Sunday, 1 for Monday, ..., 6 for Saturday
